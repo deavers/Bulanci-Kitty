@@ -29,7 +29,7 @@ void DrawHUDPlayer(SDL_Renderer *renderer, Player *player1, Player *player2)
 
         if (player->isAlive)
         {
-            // Отрисовка текста "P1" или "P2"
+            // Draw the "P1" or "P2" text
             TTF_Font *font = LoadFont("Assets/Font/Lilita_One_Regular.ttf", 12);
             if (!font)
             {

@@ -201,10 +201,10 @@ void PillowsMainMenu(SDL_Renderer *renderer, SDL_Texture *pillowTextures[], SDL_
 
 void RenderDebugMenu(SDL_Renderer *renderer, TTF_Font *font)
 {
-    SDL_Color debugColor = {255, 0, 0, 255}; // Красный цвет для дебаг текста
+    SDL_Color debugColor = {255, 0, 0, 255}; // Red for debug text
     char buffer[10];
-    int offsetX = 0; // Отступ от левого края
-    int offsetY = 0; // Отступ от верхнего края
+    int offsetX = 0; // Offset from the left edge
+    int offsetY = 0; // Offset from the top edge
     int spacing = TEXTURE_SIZE;
 
     for (int i = 0; i < MAP_HEIGHT; i++)
@@ -230,8 +230,8 @@ void RenderDebugMenu(SDL_Renderer *renderer, TTF_Font *font)
             }
 
             SDL_Rect destRect = {
-                offsetX + j * spacing, // Позиция по X
-                offsetY + i * spacing, // Позиция по Y
+                offsetX + j * spacing, // X position
+                offsetY + i * spacing, // Y position
                 textSurface->w,
                 textSurface->h};
 

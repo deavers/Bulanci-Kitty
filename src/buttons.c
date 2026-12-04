@@ -387,7 +387,7 @@ void ShowGameMenuButtons(SDL_Renderer *renderer, TTF_Font *font, int *botsCount,
         }
         else
         {
-            pillowRect.x = gameStartButtonRects[gameStartSelectedButton].x + gameStartButtonRects[gameStartSelectedButton].w + 10; // 10 пикселей отступ
+            pillowRect.x = gameStartButtonRects[gameStartSelectedButton].x + gameStartButtonRects[gameStartSelectedButton].w + 10; // 10-pixel gap
             pillowRect.y = gameStartButtonRects[gameStartSelectedButton].y + (buttonHeight - pillowRect.h) / 2;
         }
 
